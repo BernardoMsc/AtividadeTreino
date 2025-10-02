@@ -1,4 +1,8 @@
 {
   "name": "treino0110",
-  "slug": "treino0110"
+  "slug": "treino0110",
+  "plugins": [
+    "expo-sqlite",
+    "expo-router"
+  ]
 }
