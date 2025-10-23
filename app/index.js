@@ -11,6 +11,14 @@ export default function Home() {
         <Button title="Ir para a tela das atividades" />
       </Link>
 
+      <Link href="/pokemon" asChild>
+        <Button title="Ir para o pokemon" />
+      </Link>
+
+            <Link href="/cep" asChild>
+        <Button title="Ir para o cep" />
+      </Link>
+
     </View>
   );
 }
